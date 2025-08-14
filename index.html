@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compiuter store</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Layout com tabela -->
+  <table class="layout-table">
+    <tr>
+      <td colspan="2">
+        <header>
+          <div class="logo">
+            <img src="https://pt.bloggif.com/tmp/466d351ffd1f76e287195acacf78ca87/text.gif?1755201743" alt="">
+          </div>
+          <p class="tagline">Computadores especializados para cada perfil</p>
+          <div class="marquee">
+            <span>★✰★ NOVOS PRODUTOS DISPONÍVEIS! COMPRE JÁ! ★✰★ VISITE NOSSA LOJA! ★✰★ OFERTAS ESPECIAIS! ★✰★</span>
+          </div>
+        </header>
+      </td>
+    </tr>
+    
+    <tr>
+      <td colspan="2">
+        <div class="navbar">
+          <h2>Selecione seu perfil:</h2>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="todos">
+              <i class="fas fa-layer-group"></i> Todos
+            </button>
+            <button class="filter-btn" data-filter="gamer">
+              <i class="fas fa-gamepad"></i> Gamer
+            </button>
+            <button class="filter-btn" data-filter="programador">
+              <i class="fas fa-code"></i> Programador
+            </button>
+            <button class="filter-btn" data-filter="estudante">
+              <i class="fas fa-graduation-cap"></i> Estudante
+            </button>
+          </div>
+        </div>
+      </td>
+    </tr>
+    
+    <tr>
+      <td width="75%">
+        <div class="main-content">
+
+          
+          <div class="stars"></div>
+          
+          <h2 style="text-align: center; color: #0000FF; font-family: 'Impact'; text-shadow: 2px 2px 0 #FF0000;">
+            <i class="fas fa-desktop"></i> NOSSOS PRODUTOS <i class="fas fa-desktop"></i>
+          </h2>
+          
+          <div class="divider"></div>
+          
+          <main class="products" id="products-container">
+            <!-- Produtos serão inseridos aqui pelo JavaScript -->
+          </main>
+        </div>
+      </td>
+      
+      <td width="25%">
+        <div class="sidebar">
+          <h3>MEU SITE</h3>
+          
+          <div class="counter">
+            <i class="fas fa-eye"></i> 0012345
+          </div>
+          
+
+          <div class="guestbook">
+            <h4>LIVRO DE VISITAS</h4>
+            <textarea placeholder="Deixe seu comentário..."></textarea>
+            <button>ASSINAR</button>
+          </div>
+          
+          <div style="text-align: center; margin-top: 20px;">
+            <img src="https://blob.gifcities.org/gifcities/3FUFD34X6MDCO3TGAV4L7BUZNOTKVFRK.gif" alt="Netscape">
+            <img src="https://blob.gifcities.org/gifcities/24M35M4BXFIBIUSTT5JFL7DWSDZNIB45.gif" alt="Internet Explorer">
+            <p>Melhor visualizado com:</p>
+            <p>Resolução 800x600</p>
+          </div>
+          
+          <div style="margin-top: 20px; text-align: center;">
+            <a href="mailto:webmaster@compiuterrrlol.com" class="email-link">
+              <i class="fas fa-envelope"></i> FALE CONOSCO
+            </a>
+          </div>
+        </div>
+      </td>
+    </tr>
+    
+    <tr>
+      <td colspan="2">
+        <footer>
+          <div class="footer-logo">
+            <img src="https://pt.bloggif.com/tmp/466d351ffd1f76e287195acacf78ca87/text.gif?1755201743" alt="">
+          </div>
+          <p>Soluções tecnológicas personalizadas para suas necessidades</p>
+          
+          <div class="footer-links">
+            <a href="#"><i class="fas fa-info-circle"></i> Sobre Nós</a>
+            <a href="#"><i class="fas fa-shipping-fast"></i> Entrega</a>
+            <a href="#"><i class="fas fa-headset"></i> Suporte</a>
+          </div>
+          
+          <p class="copyright">&copy; 2025 compiuter. Todos os direitos foram roubados.</p>
+          
+          <div style="margin-top: 15px;">
+            <img src="https://blob.gifcities.org/gifcities/CKBCIHH4BVLM6QQPS54NKK5TAVOBRQEX.gif" alt="HTML">
+            <img src="https://blob.gifcities.org/gifcities/4YFEN2MFGFYWQFBMPFFGHT3OHQYNPBPV.gif" alt="Best Viewed With">
+          </div>
+        </footer>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Modal para detalhes do produto -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div class="modal-body" id="modal-body">
+        <!-- Conteúdo do modal será preenchido pelo JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Pinguim e balão de fala -->
+  <div class="penguin-container">
+    <div class="penguin-tooltip" id="penguin-tooltip">sou o penguin dos Compiuter</div>
+    <img src="https://media.tenor.com/u6_QdlnIMwcAAAAj/club-penguin-penguin.gif" alt="Tech Penguin" class="penguin">
+  </div>
+
+  <script src="data.js"></script>
+</body>
+</html>
